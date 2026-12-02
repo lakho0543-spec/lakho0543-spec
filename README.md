@@ -54,8 +54,9 @@ Replace `#` with real links where public; remove the link if the repo/site is pr
 ## 🌐 Connect With Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-getverse.dev-00f0ff?style=for-the-badge&logo=vercel&logoColor=white)](https://getverse.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdul-malik-lakho-19103b292)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-malik123)
 [![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://upwork.com/freelancers/YOUR-UPWORK-ID)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/LakhoMalik58424)
 [![Email](https://img.shields.io/badge/Email-lakho0543@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lakho0543@gmail.com)
 
 ---
